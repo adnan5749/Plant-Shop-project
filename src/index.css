@@ -1,0 +1,21 @@
+﻿/* Minimal, clean base styles */
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji","Segoe UI Emoji";
+  background: #fafafa;
+  color: #111827;
+}
+button {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+h1,h2,h3 { margin: 0 0 8px; }
